@@ -1,72 +1,66 @@
-## Hi there! 👋
-
-I'm a Software Developer/Full Stack Engineer who is exploring building new projects and ideas.
-<br/>
-
-<br/>
-
-
-**You can find me at** 
-
-<div>
- <a href="https://www.neelparihar.com" target="_blank">
-  <img align="left" alt="Neel's Youtube" width="45px" src="https://img.icons8.com/nolan/96/america.png" />
-</a>
-  
-<a href="https://linkedin.com/in/neel-parihar" target="_blank">
-  <img align="left" alt="Neel's Linkdein" width="45px" src="https://img.icons8.com/nolan/96/linkedin.png" />
-</a>
-<a href="https://github.com/NeelParihar" target="_blank">
-  <img align="left" alt="Neel's Github" width="45px" src="https://img.icons8.com/nolan/96/github.png" />
-</a>
-<a href="https://instagram.com/neelpariharr/" target="_blank">
-  <img align="left" alt="Neel's Instagram" width="45px" src="https://img.icons8.com/nolan/96/instagram-new.png" />
-</a>
-<a href="https://www.youtube.com/channel/UCJC0IYiHNOmNmDP1PQDrUrA/" target="_blank">
-  <img align="left" alt="Neel's Youtube" width="45px" src="https://img.icons8.com/nolan/96/youtube.png" />
-</a>
-</div>
-
-<!--
-**🔧 Languages and Tools:**  
-
-
-![](https://img.shields.io/badge/Code-C++-informational?style=flat&logo=c%2B%2B&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-Java-informational?style=flat&logo=java&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-Python-informational?style=flat&logo=python&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-JavaScript-informational?logo=javascript&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-HTML-informational?style=flat&logo=HTML&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-CSS-informational?style=flat&logo=css&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Code-Dart-informational?style=flat&logo=dart&logoColor=white&color=14ffec)
-
-
-![](https://img.shields.io/badge/Code-ReactJs-informational?style=flat&logo=react&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Code-Django-informational?style=flat&logo=django&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Code-Flask-informational?style=flat&logo=flask&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Code-Android-informational?style=flat&logo=android&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Code-Flutter-informational?style=flat&logo=flutter&logoColor=white&color=7B68EE)
-
-![](https://img.shields.io/badge/OS-Linux-informational?style=flat&logo=linux&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/OS-Mac-informational?style=flat&logo=apple&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/Editor-Visual_Studio_Code-informational?style=flat&logo=visual-studio-code&logoColor=white&color=14ffec)
-![](https://img.shields.io/badge/VCS-Git-informational?style=flat&logo=git&logoColor=white&color=14ffec)
-
-![](https://img.shields.io/badge/Tools-PostgreSQL-informational?style=flat&logo=postgresql&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Tools-MySQL-informational?style=flat&logo=mysql&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Tools-Firebase-informational?style=flat&logo=firebase&logoColor=white&color=7B68EE)
-![](https://img.shields.io/badge/Tools-Cloud_Firestore-informational?style=flat&logo=firebase&logoColor=white&color=7B68EE)
-
--->
-<br/>
-  <!--
 <div align="center">
-<a href="https://github.com/NeelParihar">
-  <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeelParihar&theme=dark&layout=compact&exclude_repo=colordetection" />
-</a>
-
-<a href="https://github.com/NeelParihar">
- <img align="center" src="https://github-readme-stats.vercel.app/api?username=NeelParihar&show_icons=true&theme=dark&layout=compact" alt="Neel's github stats"/>
-</a>
-
+  <img src="./assets/header.svg" alt="Neel Parihar — terminal welcome banner" width="100%" />
 </div>
-  -->
+
+<br/>
+
+### `> whoami`
+
+```txt
+⏺ Neel Parihar — Software Developer / Full Stack Engineer
+  ⎿  building new projects & ideas, now with AI agents in the loop
+```
+
+I'm a full stack engineer exploring what software looks like in the **agentic AI age** —
+where products don't just respond, they *reason, plan and act*. I like taking ideas from a
+blank editor to something real people use, and lately that means wiring LLMs, tools and
+agents into actual products.
+
+<br/>
+
+### `> cat ./focus.md`
+
+| ✻ | What I'm into |
+|---|---|
+| 🤖 | **Agentic workflows** — LLMs that plan, call tools and finish tasks end-to-end |
+| 🔌 | **MCP & tool use** — giving models safe, useful access to real systems |
+| 🧠 | **RAG & context engineering** — getting the right info to the model at the right time |
+| 🛠️ | **AI-native dev tools** — CLIs and copilots that make shipping faster |
+| 🌐 | **Full stack products** — clean UIs on top of solid backends |
+
+<br/>
+
+### `> ls ~/stack`
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,nodejs,python,tailwind,postgres,supabase,docker,git,vercel&theme=dark" alt="Tech stack" />
+</p>
+
+
+
+<!-- <div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=NeelParihar&show_icons=true&hide_border=true&bg_color=141413&title_color=e07a5f&icon_color=e07a5f&text_color=ece9e0&include_all_commits=true" alt="Neel's GitHub stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NeelParihar&layout=compact&hide_border=true&bg_color=141413&title_color=e07a5f&text_color=ece9e0&exclude_repo=colordetection" alt="Top languages" />
+</div> -->
+
+<br/>
+
+### `> open --links`
+
+<p align="left">
+  <a href="https://www.neelparihar.com"><img src="https://img.shields.io/badge/website-neelparihar.com-e07a5f?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=141413" alt="Website" /></a>
+  <a href="https://linkedin.com/in/neel-parihar"><img src="https://img.shields.io/badge/LinkedIn-neel--parihar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=141413" alt="LinkedIn" /></a>
+  <a href="https://github.com/NeelParihar"><img src="https://img.shields.io/badge/GitHub-NeelParihar-ece9e0?style=for-the-badge&logo=github&logoColor=white&labelColor=141413" alt="GitHub" /></a>
+  <a href="https://instagram.com/neelpariharr/"><img src="https://img.shields.io/badge/Instagram-neelpariharr-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=141413" alt="Instagram" /></a>
+  <!-- <a href="https://www.youtube.com/channel/UCJC0IYiHNOmNmDP1PQDrUrA/"><img src="https://img.shields.io/badge/YouTube-channel-FF0000?style=for-the-badge&logo=youtube&logoColor=white&labelColor=141413" alt="YouTube" /></a> -->
+</p>
+
+<br/>
+
+<div align="center">
+  <img src="./assets/footer.svg" alt="status line" width="100%" />
+</div>
+
+<div align="center">
+  <img src="./assets/desk.svg" alt="A cozy desk by a window, curtains moving in the breeze, laptop glowing" width="100%" />
+</div>
